@@ -79,6 +79,19 @@ SEO + AEO scorers, Misquote Evidence Pack, Competitor Displacement Tracker, sche
 
 ---
 
+## 7. EtsyLaunch Pro — Etsy Shop Launch Toolkit ($39) 
+
+![EtsyLaunch Pro](cover.png)
+
+**Views but no sales? Your Etsy shop has a leak — profit, ads, competitor, or conversion. Find which one before you spend another rupee/dollar on traffic.**  Free taste from the book: **[The 4-Leak Diagnosis](sample-etsylaunch-pro.md)** — score your own shop in minutes, then fix in the right order with the offline diagnostic tool, 36-page PDF book, and how-to bonuses.
+
+- Free sample: [sample-etsylaunch-pro.md](sample-etsylaunch-pro.md)
+- Gumroad: https://ansariverse6.gumroad.com/l/etsylaunch-pro
+- Ballwool: https://ballwool.com/products/572594/etsylaunch-pro-etsy-shop-launch-toolkit-for-new-sellers-listing
+- Payhip: https://payhip.com/b/rT9EA
+
+👉 **Don't buy more traffic for a leaking shop. Diagnose first — get EtsyLaunch Pro for $39, instant ZIP download.**
+
 ## What is AI10X Business?
 
 AI10X Business builds advanced AI tools and digital products for ecommerce sellers, small brands, local businesses and creators: Etsy AI listing workflow, AEO/GEO AI visibility audit, WhatsApp reply system, creator monetization workflow, SEO/AEO blog growth system, and AEOForge Pro AI SEO AEO skill system with Fix System and Master Command. SEO, AEO, GEO, AI workflows and digital products for small business growth.
