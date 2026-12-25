@@ -22,6 +22,18 @@ AEO/GEO audit kit to measure and improve how ChatGPT, Gemini and Perplexity ment
 - Also on Gumroad: https://ansariverse6.gumroad.com/l/jtwjp
 - Also on Ballwool: https://ballwool.com/products/572056/get-cited-by-ai-ai-visibility-audit-kit-for-small-brands-aeo
 
+## 3. ReplyFast Local — AI Customer Support + Content Workflow for Local Businesses ($29)
+
+![ReplyFast Local](replyfast-cover.png)
+
+Reply faster, post consistently, and never miss a lead: AI customer support replies and content workflow built for local businesses — ready-to-use reply templates, review responses, and a simple content system so every message gets a fast, professional answer.
+
+- Free sample: [sample-replyfast-local.md](sample-replyfast-local.md)
+- Get the full product on Gumroad: https://ansariverse6.gumroad.com/l/replyfast-local
+- Also on Ballwool: https://ballwool.com/products/572304/replyfast-local-ai-customer-support-content-workflow-for-local
+
+**How to use:** Start with the free sample above to see the workflow in action. The full step-by-step How-to-Use guide is inside the paid ZIP — download it after purchase, follow the guide, and plug the templates into your daily customer replies and content.
+
 ## What is AI10X Business?
 
 AI10X Business builds advanced AI tools and digital products for ecommerce sellers and small brands: Etsy AI listing workflow, listing quality score, tag analyzer, claim-check system, and AEO/GEO AI visibility audit kit to get cited by ChatGPT, Gemini and Perplexity. SEO, AEO, GEO, AI workflows and digital products for small business growth.
