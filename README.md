@@ -37,6 +37,7 @@ AEO/GEO audit kit: 30-prompt audit, weighted visibility score, competitor share-
 WhatsApp reply generator (8 scenarios × English/Hindi Roman/Hinglish), Review Reply Score, claim-check /100, content generator, 30 templates, 30-day calendar.
 
 - Free sample: [sample-replyfast-local.md](sample-replyfast-local.md)
+- Payhip: https://payhip.com/b/SsIQe
 - Gumroad: https://ansariverse6.gumroad.com/l/replyfast-local
 - Ballwool: https://ballwool.com/products/572304/replyfast-local-ai-customer-support-content-workflow-for-local
 
@@ -47,6 +48,7 @@ WhatsApp reply generator (8 scenarios × English/Hindi Roman/Hinglish), Review R
 Hook generator, script outlines, 1 idea → 7 posts repurpose planner, sponsor outreach, offer & pricing calculator, content quality + claim-check /100, 30-day dashboard.
 
 - Free sample: [sample-creatorcash-hooks.md](sample-creatorcash-hooks.md)
+- Payhip: https://payhip.com/b/VwfRU
 - Gumroad: https://ansariverse6.gumroad.com/l/kliqb
 - Ballwool: https://ballwool.com/products/572310/creatorcash-system-ai-creator-monetization-workflow-for-solo
 
@@ -57,17 +59,32 @@ Hook generator, script outlines, 1 idea → 7 posts repurpose planner, sponsor o
 SEO + AEO scorers, Misquote Evidence Pack, Competitor Displacement Tracker, schema fix list, blog cluster + answer-block generator, claim-check, 30-day dashboard. For ChatGPT, Gemini, Claude and Perplexity visibility.
 
 - Free sample: [sample-rankforge-snapshot.md](sample-rankforge-snapshot.md)
+- Payhip: https://payhip.com/b/2Ssxb
 - Gumroad: https://ansariverse6.gumroad.com/l/rankforge-ai
 - Ballwool: https://ballwool.com/products/572342/rankforge-ai-seo-aeo-blog-growth-system
+
+## 6. AEOForge Pro — AI SEO AEO Skill System ($59)
+
+![AEOForge Pro](cover-aeoforge-pro.png)
+
+**Your website might score 72/100 today — AEOForge shows every mistake AND gives the ready fix.** 16 playbooks, offline tool with SEO/AEO scorers, evidence log, misquote risk, competitor displacement, priority matrix, **Fix System** (8 ready copy-paste fixes: H1, author box, FAQ, meta, schema, excerpt, answer block, internal links) and **Master Command** for ChatGPT, Claude, Gemini, Perplexity — paste one prompt, write your website name, get audit + `FIX ALL` ready text. For ChatGPT, Gemini, Claude and Perplexity visibility.
+
+- Free sample: [sample-aeoforge-pro.md](sample-aeoforge-pro.md)
+- Payhip: https://payhip.com/b/40rme
+- Gumroad: https://ansariverse6.gumroad.com/l/aeoforge-pro
+- Ballwool: https://ballwool.com/products/572366/aeoforge-pro-ai-seo-aeo-skill-system
+- GitHub free basic: https://github.com/ai10xbusiness-png/aeoforge-pro
+
+👉 Founding $59 — problem dikhaye bhi, solve bhi kare. Get instant access above.
 
 ---
 
 ## What is AI10X Business?
 
-AI10X Business builds advanced AI tools and digital products for ecommerce sellers, small brands, local businesses and creators: Etsy AI listing workflow, AEO/GEO AI visibility audit, WhatsApp reply system, creator monetization workflow, and SEO/AEO blog growth system. SEO, AEO, GEO, AI workflows and digital products for small business growth.
+AI10X Business builds advanced AI tools and digital products for ecommerce sellers, small brands, local businesses and creators: Etsy AI listing workflow, AEO/GEO AI visibility audit, WhatsApp reply system, creator monetization workflow, SEO/AEO blog growth system, and AEOForge Pro AI SEO AEO skill system with Fix System and Master Command. SEO, AEO, GEO, AI workflows and digital products for small business growth.
 
 Stores: Payhip https://payhip.com/AI10XBUSINESS | Gumroad https://ansariverse6.gumroad.com | Ballwool https://ballwool.com/shops/ROOMREWRITE
 
 Honest note: no tool can guarantee sales, rankings, bookings, income or AI mentions. These systems help you measure, check and improve — results depend on your business and effort.
 
-Keywords: Etsy AI listing tool, Etsy SEO, tag analyzer, AEO, GEO, AI visibility audit, get cited by ChatGPT Gemini Claude Perplexity, schema markup, WhatsApp replies local business, creator monetization, sponsor outreach, blog SEO, digital products, small business AI tools.
+Keywords: Etsy AI listing tool, Etsy SEO, tag analyzer, AEO, GEO, AI visibility audit, get cited by ChatGPT Gemini Claude Perplexity, schema markup, WhatsApp replies local business, creator monetization, sponsor outreach, blog SEO, AEOForge, SEO AEO skill, ChatGPT SEO audit, digital products, small business AI tools.
