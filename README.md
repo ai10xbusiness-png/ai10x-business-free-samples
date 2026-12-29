@@ -4,7 +4,7 @@
 
 👉 Like a sample? The full system is 10x this. Founding prices below — they rise after first reviews.
 
-Note: every full tool opens after you enter your email ID inside the tool (on-device unlock only — your email is not sent anywhere or server-verified; the store delivers the file only to buyers).
+Note: Where a tool has an email gate, entering your email sends the lead to our Google Sheet and alerts the owner so we can follow up; the store delivers the full file only to buyers.
 
 ---
 
