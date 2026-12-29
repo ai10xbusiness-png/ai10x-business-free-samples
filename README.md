@@ -102,3 +102,12 @@ Honest note: no tool can guarantee sales, rankings, bookings, income or AI menti
 
 Keywords: Etsy AI listing tool, Etsy SEO, tag analyzer, AEO, GEO, AI visibility audit, get cited by ChatGPT Gemini Claude Perplexity, schema markup, WhatsApp replies local business, creator monetization, sponsor outreach, blog SEO, AEOForge, SEO AEO skill, ChatGPT SEO audit, digital products, small business AI tools.
 Support: ai10xbusiness@gmail.com
+
+
+## How to Use
+
+1. Pick a free sample from the list above that matches your problem.
+2. Open the sample file or free basic tool and follow the steps inside it on your own shop or business data.
+3. Check the output against the honest notes in this README — samples are about 10% of each full system.
+4. If the sample helps, use the store links above (Ballwool https://ballwool.com/shops/ROOMREWRITE or Gumroad https://ansariverse6.gumroad.com) to get the full system with all guides and bonuses.
+5. Need help choosing? Email support: ai10xbusiness@gmail.com
